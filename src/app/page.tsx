@@ -1,0 +1,10 @@
+'use client'
+
+import { Button } from "@/components/ui/button";
+import { toast } from "sonner";
+
+export default function Home() {
+  return (
+      <Button size={'xs'} onClick={() => toast.success('Somethings')}>Click me</Button>
+  );
+}
